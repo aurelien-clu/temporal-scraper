@@ -1,3 +1,5 @@
+
+
 # Example of a Python Temporal.io scraper
 
 [![Python](https://img.shields.io/badge/Python3.9-Python?style=for-the-badge&logo=Python)](https://www.python.org/downloads/release/python-390/)
@@ -33,12 +35,12 @@ poetry install
 temporal server start-dev
 
 # terminal 2
-python src/run_worker.py
+poetry run python src/run_worker.py
 # you could start more workers with more terminals, here it won't be necessary
 
 # terminal 3
 mkdir -p data
-python src/run_workflow.py --url=https://news.yahoo.com --output-dir=data
+poetry run python src/run_workflow.py --url=https://news.yahoo.com --output-dir=data
 ```
 
 ```bash
